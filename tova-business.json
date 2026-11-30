@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-11-30T01:14:49.352Z",
+  "slug": "autoproservice",
+  "name": "Auto Pro Car and Truck Servicing",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Mechanics & car repair",
+    "niche": "mechanics & car repair",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "+6433496230",
+    "email": "info@autoproservice.nz",
+    "address": "308 Waterloo Rd, Christchurch",
+    "hours": [
+      "Mon-Sat: 8 AM – 4:30 PM"
+    ]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/1711693765714682"
+  },
+  "about": {
+    "overview": "Whether you are comparing low-cost entry offers or simply want a trusted place to play, it helps to start with the best online casino nz options and check how each site handles payments, licensing and support. Players who prefer smaller initial outlays can also explore a 1 deposit casino nz deal, while anyone who values fast mobile transactions may want to review apple pay casinos before signing up.",
+    "tagline": "Home",
+    "services": [
+      "Online Casino Guide for New Zealand Players",
+      "Online Casinos in New Zealand: A Quick Guide",
+      "Online Casino Picks for New Zealand Players",
+      "Auto Pro"
+    ]
+  },
+  "before": {
+    "url": "http://www.autoproservice.nz/",
+    "domain": "autoproservice.nz",
+    "finalUrl": "http://www.autoproservice.nz/",
+    "title": "Auto Pro – Car & Truck Servicing",
+    "pages": 6,
+    "score": 69,
+    "assessedAt": "2026-11-29T13:01:58.849Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://www.autoproservice.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "broken-links",
+        "title": "Broken links",
+        "evidence": "4 of 4 checked links fail, e.g. http://www.autoproservice.nz/wof/."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "9 of 14 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/auto-pro-car-and-truck-servicing/",
+    "repoUrl": "https://github.com/tova-studio/auto-pro-car-and-truck-servicing",
+    "generator": "claude",
+    "accent": "#7a00df",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-11-30T01:14:49.352Z"
+  }
+}
